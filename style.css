@@ -1,0 +1,101 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-image: url("/images/snow_flower.jpg");
+  background-size: cover;
+}
+.main {
+  max-width: 500px;
+  max-height: 800px;
+  padding: 30px;
+  border: 2px solid rgba(255, 255, 255, 0.5);
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.25);
+  backdrop-filter: blur(10px);
+}
+
+h2 {
+  font-weight: 900px;
+  font-size: 30px;
+  text-align: center;
+  line-height: 60px;
+  color: rgba(20, 20, 20, 0.8);
+  margin-bottom: 10px;
+}
+.field {
+  line-height: 30px;
+  font-size: 15px;
+  margin-bottom: 10px;
+  border-bottom: 2px solid rgba(250, 250, 250, 0.8);
+}
+.field label {
+  color: rgb(19, 11, 2);
+  font-weight: 500;
+  font-size: 18px;
+  display: block;
+}
+.field input {
+  width: 90%;
+  color: white;
+  height: 30px;
+  font-size: 14px;
+  background: transparent;
+  border: none;
+  /* border-bottom: 1px solid rgba(250, 250, 250, 0.8); */
+}
+.field input:focus {
+  text-transform: capitalize;
+  outline: none;
+}
+.field input::placeholder {
+  color: rgba(0, 0, 0, 0.45);
+}
+.field i {
+  color: #fff;
+}
+.options {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  color: #fff;
+  margin-bottom: 10px;
+}
+input[type="checkbox"] {
+  accent-color: purple;
+  margin-right: 5px;
+}
+a {
+  color: rgba(0, 0, 255, 0.55);
+  text-decoration: none;
+  margin-left: 5px;
+}
+button {
+  width: 100%;
+  font-size: medium;
+  font-weight: bold;
+  text-align: center;
+  line-height: 30px;
+  margin: 5px 0;
+  color: rgba(20, 20, 20, 0.8);
+  border: 2px solid rgba(255, 255, 255, 0.8);
+  border-radius: 13px;
+  cursor: pointer;
+}
+button:focus {
+  color: #fff;
+  background: rgba(20, 20, 20, 0.8);
+}
+.s_up {
+  display: flex;
+  justify-content: space-between;
+  color: #fff;
+  margin-bottom: 20px;
+}
